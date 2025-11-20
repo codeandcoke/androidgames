@@ -1,7 +1,5 @@
 package com.svalero.androidgames.model;
 
-import android.widget.Toast;
-
 import com.svalero.androidgames.api.GameApi;
 import com.svalero.androidgames.api.GameApiInterface;
 import com.svalero.androidgames.contract.GameListContract;

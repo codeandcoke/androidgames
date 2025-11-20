@@ -13,18 +13,12 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.svalero.androidgames.R;
 import com.svalero.androidgames.adapter.GameAdapter;
-import com.svalero.androidgames.api.GameApi;
-import com.svalero.androidgames.api.GameApiInterface;
 import com.svalero.androidgames.contract.GameListContract;
 import com.svalero.androidgames.domain.Game;
 import com.svalero.androidgames.presenter.GameListPresenter;
 
 import java.util.ArrayList;
 import java.util.List;
-
-import retrofit2.Call;
-import retrofit2.Callback;
-import retrofit2.Response;
 
 public class GameListView extends AppCompatActivity implements GameListContract.View {
 
@@ -82,7 +76,7 @@ public class GameListView extends AppCompatActivity implements GameListContract.
     @Override
     public boolean onOptionsItemSelected(@NonNull MenuItem item) {
         if (item.getItemId() == R.id.action_register_game) {
-            Intent intent = new Intent(this, RegisterGameActivity.class);
+            Intent intent = new Intent(this, RegisterGameView.class);
             startActivity(intent);
 
             return true;
